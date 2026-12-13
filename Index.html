@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WINGS Scholarship 2026 Registration</title>
+  <link rel="icon" type="image/png" href="/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --green: #087d49;
+      --green-dark: #05643a;
+      --green-soft: #eaf7ef;
+      --ink: #17251e;
+      --muted: #68776f;
+      --line: #e1e9e4;
+      --bg: #f3f7f4
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Inter, "Hind Siliguri", sans-serif
+    }
+
+    .hero {
+      background: linear-gradient(125deg, #05643a, #a4eecd);
+      color: white;
+      padding: 30px 18px 54px;
+      text-align: center
+    }
+
+    .brand {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .brand-mark {
+      width: 100px;
+      height: 100px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto
+    }
+
+    .brand-mark img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain
+    }
+
+    .brand h1 {
+      font-size: clamp(25px, 5vw, 40px);
+      margin: 0;
+      letter-spacing: .5px
+    }
+
+    .brand p {
+      margin: 4px 0 0;
+      color: #d8f5e5;
+      font-size: 13px
+    }
+
+    .hero .sub {
+      margin: 20px 0 0;
+      color: #e2f6e9;
+      font-size: 14px
+    }
+
+    .wrap {
+      max-width: 850px;
+      margin: -30px auto 50px;
+      padding: 0 16px
+    }
+
+    .card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 0 12px 36px #153c2510;
+      overflow: hidden
+    }
+
+    .card-head {
+      padding: 24px 28px 18px;
+      border-bottom: 1px solid var(--line)
+    }
+
+    .card-head h2 {
+      margin: 0;
+      font-size: 21px
+    }
+
+    .card-head p {
+      margin: 7px 0 0;
+      color: var(--muted);
+      font-size: 13px
+    }
+
+    form {
+      padding: 24px 28px 30px
+    }
+
+    .section {
+      margin: 0 0 26px
+    }
+
+    .section-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0 0 16px;
+      display: flex;
+      align-items: center;
+      gap: 9px
+    }
+
+    .section-title:before {
+      content: "";
+      width: 4px;
+      height: 19px;
+      border-radius: 5px;
+      background: var(--green)
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px
+    }
+
+    .field {
+      min-width: 0
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 7px
+    }
+
+    .req {
+      color: #d04444
+    }
+
+    input,
+    select {
+      width: 100%;
+      height: 46px;
+      border: 1px solid #dce5df;
+      border-radius: 10px;
+      padding: 0 13px;
+      font: inherit;
+      font-size: 14px;
+      color: var(--ink);
+      background: #fff;
+      outline: none;
+      transition: .2s
+    }
+
+    input:focus,
+    select:focus {
+      border-color: var(--green);
+      box-shadow: 0 0 0 3px #087d4918
+    }
+
+    input::placeholder {
+      color: #a1ada6
+    }
+
+    .full {
+      grid-column: 1/-1
+    }
+
+    .hint {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 6px
+    }
+
+    .photo-box {
+      border: 1.5px dashed #b9cfc1;
+      background: #fbfefc;
+      border-radius: 13px;
+      padding: 17px;
+      display: flex;
+      align-items: center;
+      gap: 15px
+    }
+
+    .photo-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
+      background: var(--green-soft);
+      display: grid;
+      place-items: center;
+      font-size: 22px
+    }
+
+    .photo-box strong {
+      font-size: 13px
+    }
+
+    .photo-box p {
+      font-size: 11px;
+      color: var(--muted);
+      margin: 5px 0 0
+    }
+
+    input[type=file] {
+      height: auto;
+      border: 0;
+      padding: 0;
+      margin-top: 9px;
+      font-size: 12px
+    }
+
+    .fee {
+      background: linear-gradient(135deg, #eaf7ef, #f5fbf7);
+      border: 1px solid #cce8d6;
+      border-radius: 14px;
+      padding: 19px
+    }
+
+    .fee-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: center
+    }
+
+    .fee h3 {
+      margin: 0;
+      color: var(--green-dark);
+      font-size: 18px
+    }
+
+    .fee .amount {
+      font-size: 25px;
+      font-weight: 800;
+      color: var(--green-dark)
+    }
+
+    .fee p {
+      font-size: 12px;
+      color: #4c6557;
+      margin: 8px 0
+    }
+
+    .number {
+      font-weight: 800;
+      font-size: 17px;
+      letter-spacing: .4px;
+      color: #174d31
+    }
+
+    .fee-note {
+      font-family: "Hind Siliguri", sans-serif;
+      font-size: 14px !important;
+      line-height: 1.7
+    }
+
+    .fee .grid {
+      margin-top: 14px
+    }
+
+    .submit {
+      width: 100%;
+      height: 51px;
+      border: 0;
+      border-radius: 11px;
+      background: var(--green);
+      color: white;
+      font: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: .2s;
+      margin-top: 22px
+    }
+
+    .submit:hover:not(:disabled) {
+      background: var(--green-dark);
+      transform: translateY(-1px)
+    }
+
+    .submit:disabled {
+      background: #bdc9c1;
+      cursor: not-allowed;
+      color: #f7f8f7
+    }
+
+    .status {
+      display: none;
+      margin-top: 16px;
+      padding: 14px;
+      border-radius: 11px;
+      font-size: 13px;
+      line-height: 1.6
+    }
+
+    .status.success {
+      display: block;
+      background: #eaf7ef;
+      color: #145c35;
+      border: 1px solid #c8e7d3
+    }
+
+    .status.error {
+      display: block;
+      background: #fff0ef;
+      color: #a32e2e;
+      border: 1px solid #f4d0cd
+    }
+
+    .result-link {
+      display: inline-block;
+      margin-top: 8px;
+      color: var(--green-dark);
+      font-weight: 700
+    }
+
+    .footer {
+      text-align: center;
+      color: #829087;
+      font-size: 11px;
+      padding: 18px
+    }
+
+    .required-note {
+      font-size: 11px;
+      color: var(--muted)
+    }
+
+    @media(max-width:600px) {
+      .hero {
+        padding: 24px 14px 48px
+      }
+
+      .brand-mark {
+        width: 42px;
+        height: 42px;
+        border-radius: 12px
+      }
+
+      .brand-mark img {
+        width: 30px;
+        height: 30px
+      }
+
+      .wrap {
+        padding: 0 11px
+      }
+
+      .card-head {
+        padding: 21px 19px 16px
+      }
+
+      form {
+        padding: 21px 18px 25px
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+        gap: 14px
+      }
+
+      .full {
+        grid-column: auto
+      }
+
+      .fee .grid {
+        grid-template-columns: 1fr
+      }
+
+      .fee-top {
+        align-items: flex-start
+      }
+    }
+
+    .modal-bg{position:fixed;inset:0;background:rgba(10,30,20,.6);display:none;align-items:center;justify-content:center;padding:16px;z-index:100}
+    .modal-bg.show{display:flex}
+    .modal{background:#fff;border-radius:20px;max-width:440px;width:100%;padding:32px 26px;text-align:center;box-shadow:0 20px 60px #0004}
+    .modal .tick{width:72px;height:72px;border-radius:50%;background:var(--green-soft);color:var(--green);font-size:40px;display:grid;place-items:center;margin:0 auto 14px}
+    .modal h2{margin:0 0 8px;color:var(--green-dark);font-size:24px}
+    .modal p{color:var(--muted);font-size:14px;line-height:1.6;margin:6px 0}
+    .modal .roll{font-size:20px;font-weight:800;color:var(--ink);background:var(--green-soft);border-radius:10px;padding:10px;margin:14px 0}
+    .modal .dl{display:block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;border-radius:11px;padding:15px;margin-top:16px;font-size:16px}
+    .modal .dl:hover{background:var(--green-dark)}
+    .modal .close{margin-top:12px;background:none;border:0;color:var(--muted);font:inherit;font-size:13px;cursor:pointer;text-decoration:underline}
+    .modal .warn{color:#a32e2e;font-weight:600}
+
+    .date-wrap{position:relative}
+    .date-wrap #dob{padding-right:48px}
+    .cal-btn{position:absolute;right:4px;top:4px;width:38px;height:38px;border:0;border-radius:8px;background:var(--green-soft);font-size:18px;cursor:pointer;overflow:hidden;padding:0}
+    .cal-btn input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;border:0;padding:0}
+    .cal-btn input::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
+  </style>
+</head>
+
+<body>
+  <header class="hero">
+    <p style="align-items: center;">Bismmillah Hir Rahmanir Rahim</p>
+    <div class="brand">
+      <div class="brand-mark"><img src="https://drive.google.com/thumbnail?id=1-mQ5I8ZJNcrFzeXQpbc8OSF61aQWDSI1&sz=w200" alt="WINGS logo"></div>
+    </div>
+    <div>
+      <h2>WINGS SCHOLARSHIP EXAMINATION 2026</h2>
+    </div>
+    <div class="sub">STUDENT REGISTRATION</div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="card-head">
+        <h2>Scholarship Registration Form</h2>
+        <p>Complete the information below to submit your application. Fields marked <span class="req">*</span> are
+          required.</p>
+      </div>
+
+      <form id="registrationForm" novalidate>
+        <section class="section">
+          <h3 class="section-title">Student & Family Information</h3>
+          <div class="grid">
+            <div class="field full">
+              <label for="studentNameBn">Student Name (বাংলা) <span class="req">*</span></label>
+              <input id="studentNameBn" name="studentNameBn" required placeholder="শিক্ষার্থীর পূর্ণ নাম">
+            </div>
+            <div class="field full">
+              <label for="studentNameEn">Student Name (English) <span class="req">*</span></label>
+              <input id="studentNameEn" name="studentNameEn" required placeholder="Full name in English">
+            </div>
+            <div class="field">
+              <label for="fatherName">Father's Name (English) <span class="req">*</span></label>
+              <input id="fatherName" name="fatherName" required placeholder="Father's full name">
+            </div>
+            <div class="field">
+              <label for="motherName">Mother's Name (English) <span class="req">*</span></label>
+              <input id="motherName" name="motherName" required placeholder="Mother's full name">
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h3 class="section-title">Address</h3>
+          <div class="grid">
+            <div class="field"><label for="village">Village <span class="req">*</span></label><input id="village"
+                name="village" required placeholder="Village name"></div>
+            <div class="field"><label for="unionName">Union <span class="req">*</span></label><input id="unionName"
+                name="unionName" required placeholder="Union name"></div>
+            <div class="field"><label for="upazila">Upazila <span class="req">*</span></label><input id="upazila"
+                name="upazila" required placeholder="Upazila name"></div>
+            <div class="field"><label for="district">District <span class="req">*</span></label><input id="district"
+                name="district" required placeholder="District name"></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h3 class="section-title">Academic & Contact Information</h3>
+          <div class="grid">
+            <div class="field"><label for="dob">Date of Birth <span class="req">*</span></label><div class="date-wrap"><input id="dob" name="dob" type="text" inputmode="numeric" maxlength="10" pattern="\d{2}/\d{2}/\d{4}" placeholder="DD/MM/YYYY" autocomplete="bday" required>
+              <button type="button" class="cal-btn" tabindex="-1" aria-label="Open calendar">📅
+                <input type="date" id="dobPicker" min="1990-01-01" aria-label="Pick date of birth">
+              </button></div></div>
+            <div class="field"><label for="mobile">Mobile Number <span class="req">*</span></label><input id="mobile"
+                name="mobile" type="tel" inputmode="numeric" maxlength="11" pattern="01[3-9][0-9]{8}" required
+                placeholder="01XXXXXXXXX"></div>
+            <div class="field full"><label for="school">School <span class="req">*</span></label><input id="school"
+                name="school" required placeholder="Full name of school"></div>
+            <div class="field"><label for="studentClass">Class <span class="req">*</span></label><select
+                id="studentClass" name="studentClass" required>
+                <option value="">Select class</option>
+                <option value="3">Class Three</option>
+                <option value="4">Class Four</option>
+                <option value="5">Class Five</option>
+                <option value="6">Class Six</option>
+                <option value="7">Class Seven</option>
+                <option value="8">Class Eight</option>
+              </select></div>
+            <div class="field"><label for="gender">Gender <span class="req">*</span></label><select id="gender"
+                name="gender" required>
+                <option value="">Select gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+              </select></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h3 class="section-title">Student Photograph <span class="required-note">(Optional)</span></h3>
+          <div class="photo-box">
+            <div class="photo-icon">📷</div>
+            <div style="flex:1">
+              <strong>Upload a recent student photograph</strong>
+              <p>JPG or PNG · Maximum 5 MB · Optional</p>
+              <input id="photo" name="photo" type="file" accept="image/jpeg,image/png">
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h3 class="section-title">Registration Payment</h3>
+          <div class="fee">
+            <div class="fee-top">
+              <h3 style="color: rgb(92, 29, 29);">Registration Fee: 100 Taka</h3>
+            </div>
+            <p><em>Send money only</em></p>
+            <p><strong style="font-size:larger; color: rgb(92, 29, 29);">bKash/Nagad Number:</strong> <span class="number">01615074168</span></p>
+            <p>Personal Account</p>
+            <div class="grid">
+              <div class="field"><label for="paymentType">Payment Type <span class="req">*</span></label><select
+                  id="paymentType" name="paymentType" required>
+                  <option value="">Select payment method</option>
+                  <option value="bKash">bKash</option>
+                  <option value="Nagad">Nagad</option>
+                </select></div>
+              <div class="field">
+                <label for="paymentSenderMobile">Payment Sender Mobile <span class="req">*</span></label>
+                <input id="paymentSenderMobile" name="paymentSenderMobile" type="tel" required
+                  inputmode="numeric" maxlength="11" pattern="01[3-9][0-9]{8}"
+                  placeholder="Number used to send money"></div>
+            </div>
+            <p class="fee-note">১০০৳ রেজিস্ট্রেশন ফি প্রদানের পর পেমেন্ট নাম্বার কনফার্ম করুন।</p>
+          </div>
+        </section>
+
+        <button class="submit" id="submitButton" type="submit" disabled>Submit Application</button>
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+    <div class="footer">© 2026 WINGS Scholarship · All rights reserved</div>
+  </main>
+
+  <div class="modal-bg" id="successModal" role="dialog" aria-modal="true">
+    <div class="modal">
+      <div class="tick">✓</div>
+      <h2>Congratulations!</h2>
+      <p>Your registration for WINGS Scholarship 2026 is complete.</p>
+      <div class="roll" id="modalRoll"></div>
+      <p class="warn">Please download your Admit Card now and keep your Roll Number safe.</p>
+      <p style="font-family:'Hind Siliguri',sans-serif">অনুগ্রহ করে এখনই আপনার প্রবেশপত্র ডাউনলোড করুন।</p>
+      <a class="dl" id="modalDownload" href="#" target="_blank" rel="noopener">⬇ Download Admit Card (PDF)</a>
+      <p id="modalNote"></p>
+      <button class="close" id="modalClose" type="button">Close</button>
+    </div>
+  </div>
+
+  <script>
+    // Paste your Apps Script Web App URL (it must end with /exec)
+    const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxAg3UuGYpnfdERyGIXty6eED2RDcZVn3M0qKEKnwTYaFo002r1amkFojF-umeCxwqV/exec';
+
+    const form = document.getElementById('registrationForm');
+    const submitButton = document.getElementById('submitButton');
+    const statusBox = document.getElementById('status');
+    const requiredFields = Array.from(form.querySelectorAll('[required]'));
+
+    function isValid() {
+      return requiredFields.every(el => el.value.trim() !== '' && el.checkValidity());
+    }
+    function updateButton() {
+      submitButton.disabled = !isValid() || submitButton.dataset.busy === 'true';
+    }
+    requiredFields.forEach(el => {
+      el.addEventListener('input', updateButton);
+      el.addEventListener('change', updateButton);
+    });
+
+    function readPhoto(file) {
+      return new Promise((resolve, reject) => {
+        if (!file) return resolve(null);
+        if (!['image/jpeg', 'image/png'].includes(file.type)) return reject(new Error('Photo must be JPG or PNG.'));
+        if (file.size > 5 * 1024 * 1024) return reject(new Error('Photo must be smaller than 5 MB.'));
+        const reader = new FileReader();
+        reader.onload = () => resolve({
+          mimeType: file.type,
+          base64: String(reader.result).split(',')[1]
+        });
+        reader.onerror = () => reject(new Error('Could not read the selected photo.'));
+        reader.readAsDataURL(file);
+      });
+    }
+
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      updateButton();
+      if (!isValid()) {
+        form.reportValidity();
+        return;
+      }
+
+      submitButton.dataset.busy = 'true';
+      submitButton.disabled = true;
+      submitButton.textContent = 'Submitting...';
+      statusBox.className = 'status';
+      statusBox.textContent = '';
+
+      try {
+        const values = Object.fromEntries(new FormData(form).entries());
+        const photo = await readPhoto(document.getElementById('photo').files[0]);
+        delete values.photo;
+        values.photo = photo;
+
+        // text/plain keeps this a "simple" request, so the browser sends no CORS preflight
+        const response = await fetch(APPS_SCRIPT_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(values)
+        });
+        const result = await response.json();
+        submitButton.dataset.busy = 'false';
+
+        if (!result || !result.success) {
+          throw new Error((result && result.error) || 'Submission could not be completed.');
+        }
+
+        statusBox.className = 'status';
+        document.getElementById('modalRoll').textContent = 'Roll Number: ' + result.rollNumber;
+        const dl = document.getElementById('modalDownload');
+        const note = document.getElementById('modalNote');
+        if (result.admitCardUrl) {
+          dl.href = result.admitCardUrl;
+          dl.style.display = 'block';
+          note.textContent = '';
+        } else {
+          dl.style.display = 'none';
+          note.textContent = result.message;
+        }
+        document.getElementById('successModal').classList.add('show');
+        form.reset();
+        updateButton();
+        submitButton.textContent = 'Submit Application';
+      } catch (error) {
+        submitButton.dataset.busy = 'false';
+        statusBox.className = 'status error';
+        statusBox.textContent = (error.message === 'Failed to fetch')
+          ? 'Network problem. Please check your internet connection and try again.'
+          : (error.message || 'Could not submit the form.');
+        submitButton.textContent = 'Submit Application';
+        updateButton();
+      }
+    });
+    document.getElementById('modalClose').addEventListener('click', () => {
+      document.getElementById('successModal').classList.remove('show');
+    });
+    // Auto-format date of birth as DD/MM/YYYY while typing
+    document.getElementById('dob').addEventListener('input', e => {
+      let v = e.target.value.replace(/\D/g, '').slice(0, 8);
+      if (v.length > 4) v = v.slice(0, 2) + '/' + v.slice(2, 4) + '/' + v.slice(4);
+      else if (v.length > 2) v = v.slice(0, 2) + '/' + v.slice(2);
+      e.target.value = v;
+    });
+    // Calendar picker -> fills the DD/MM/YYYY box
+    const dobText = document.getElementById('dob');
+    const dobPicker = document.getElementById('dobPicker');
+    dobPicker.max = new Date().toISOString().slice(0, 10);
+    dobPicker.addEventListener('change', () => {
+      const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dobPicker.value);
+      if (!m) return;
+      dobText.value = m[3] + '/' + m[2] + '/' + m[1];
+      dobText.dispatchEvent(new Event('input', { bubbles: true }));
+      dobText.dispatchEvent(new Event('change', { bubbles: true }));
+    });
+    // Typing a full date moves the calendar to it
+    dobText.addEventListener('input', () => {
+      const m = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(dobText.value);
+      dobPicker.value = m ? m[3] + '-' + m[2] + '-' + m[1] : '';
+    });
+    updateButton();
+  </script>
+</body>
+
+</html>
